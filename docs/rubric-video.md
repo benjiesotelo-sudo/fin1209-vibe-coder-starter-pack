@@ -9,7 +9,7 @@ Weights are suggested starting points and may be adjusted before grading.
 | Results presentation | 20 | **(17-20)** Win rate and/or accuracy shown clearly, with sample size and the naive baseline comparison, presented honestly even if the number is not impressive. | **(12-16)** Results shown but missing one element (sample size or baseline). | **(6-11)** Results mentioned vaguely without numbers shown on screen. | **(0-5)** No results shown. |
 | Problem and strategy explanation | 15 | **(12-15)** Clearly explains what the program predicts and the rule(s) behind it, with source. | **(8-11)** Explained but thin on the "why" behind the strategy. | **(4-7)** Strategy mentioned without real explanation. | **(0-3)** Not explained. |
 | Visible contribution of every member | 10 | **(8-10)** Every member is seen or heard contributing something specific. | **(6-7)** Most members visible, one is thin. | **(3-5)** Uneven, one or more members barely appear. | **(0-2)** One person clearly did the whole video. |
-| Time limit (5 minutes) | 5 | **Full (5)**: at or under 5 minutes. | **Partial (2-4)**: slightly over, up to about 30 seconds. | There is no Weak band for this criterion; a time over by more than about 30 seconds falls straight to None. | **None (0-1)**: significantly over time. |
+| Time limit (5 minutes) | 5 | **Full (5)**: at or under 5 minutes. | **Partial (2-4)**: slightly over, up to about 30 seconds. | No Weak band for this criterion (only Full, Partial and None). | **None (0-1)**: significantly over time. |
 
 ## Required structure
 
