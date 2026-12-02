@@ -1,6 +1,10 @@
 """Checks that your environment is ready. Run this first.
 
 python toolbox/setup_check.py
+
+Pass --offline to skip the live network check. Automated CI uses
+--offline, since a live pull to a free data source can fail at
+random on a shared runner and that is not a real setup problem.
 """
 
 from __future__ import annotations
@@ -46,7 +50,12 @@ def check_network() -> bool:
 
 
 def main() -> int:
-    results = [check_python_version(), check_packages(), check_network()]
+    offline = "--offline" in sys.argv
+    results = [check_python_version(), check_packages()]
+    if offline:
+        print("[skip] network check (--offline)")
+    else:
+        results.append(check_network())
     if all(results):
         print("\nAll checks passed. You are ready to go.")
         return 0

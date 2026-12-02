@@ -27,7 +27,7 @@ jobs:
       - name: Lint
         run: |
           pip install ruff
-          ruff check toolbox
+          if [ -d toolbox ]; then ruff check toolbox; else echo "No toolbox, skipping lint."; fi
 
       - name: Run tests
         run: |
@@ -35,4 +35,4 @@ jobs:
 
       - name: Setup check
         run: |
-          if [ -f toolbox/setup_check.py ]; then python toolbox/setup_check.py; else echo "No setup check found, skipping."; fi
+          if [ -f toolbox/setup_check.py ]; then python toolbox/setup_check.py --offline; else echo "No setup check found, skipping."; fi

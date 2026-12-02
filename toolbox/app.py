@@ -5,6 +5,15 @@ Run with: streamlit run toolbox/app.py
 
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+# Streamlit runs this file directly as a script, so the repo root is not
+# automatically on sys.path. Add it so `from toolbox import ...` resolves
+# whether this is run as `streamlit run toolbox/app.py` from the repo root
+# or from somewhere else.
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
 import streamlit as st
 
 from toolbox import backtest, data_loader
