@@ -20,7 +20,7 @@ Tell the team, in plain language:
 
 ## Step 3: onboarding questions, one at a time
 
-Ask these questions one at a time. Wait for an answer before moving to the next one. Save each answer to the team file (`TEAM.md` in the starter folder) as you go.
+Ask these questions one at a time. Wait for an answer before moving to the next one. Save each answer to the team file (`TEAM.md` at the root of the team's repository; if it is not there yet, copy it from `starter/TEAM.md` in this pack first) as you go.
 
 1. Do you already have your team's repository link? If yes, check that it opens, that it is public, and that every member has access. If no, help them create it with `gh repo create`.
 2. What is your team called, and what is your project called? (See `docs/naming.md`. The project name can change later as long as it fits what you build; `docs/naming.md` has a rename checklist.)

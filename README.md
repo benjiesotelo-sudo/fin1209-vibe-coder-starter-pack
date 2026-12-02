@@ -8,7 +8,7 @@ It gives your team:
 - Docs for naming your project, your strategy, your backtest, your data, your roles, and your workflow.
 - Both grading rubrics, so you know exactly what is scored.
 - Ready-to-copy GitHub files: pull request template, issue templates, and a CI workflow.
-- A starter folder with the few files every team repo needs.
+- Starter files: the few files every team repo needs, copied to the root of the team repo.
 - An optional toolbox: a data loader, a backtest script, a sample strategy, and a Streamlit app template. All optional. Use them, replace them, or ignore them.
 
 This is not a finished app. It is scaffolding and rules. The build is yours.
