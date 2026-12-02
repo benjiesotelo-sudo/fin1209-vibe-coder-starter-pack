@@ -42,7 +42,7 @@ Read the whole fin1209-vibe-coder-starter-pack repo: AGENTS.md first, then every
 Summarize the pack to me and my team in plain language: the challenge, the fair-play rules, the two rubrics, and the checkpoints.
 Then run the onboarding process one question at a time, waiting for my answer before asking the next question.
 Save our answers to the team file as you go.
-Once onboarding is done, set up our team's own repository one step at a time: the starter folder, branch protection on main, our task board, and our first pull request.
+Once onboarding is done, set up our team's own repository one step at a time: the starter files, branch protection on main, our task board, and our first pull request.
 Our team repository is: <paste your repo link here>
 ```
 
