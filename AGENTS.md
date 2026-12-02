@@ -31,7 +31,7 @@ This repository is a starter pack for a FIN1209 final project team. It is not th
    - Copy `.github/` (pull request template, issue templates, CI workflow) into the team's repo.
    - If the team's repo is empty, make the first commit on `main` yourself: a README with the project name and the "educational project, not financial advice" disclaimer visible in it. Only after that commit exists, set up branch protection on `main` through `gh`, as described in `docs/workflow.md`. With the lock on, remember the person who opens a pull request cannot approve their own, a second member has to.
    - Everything after that first commit goes in through a pull request from a branch, never a direct push, including the files above.
-   - Set up a task board using GitHub Issues and Projects.
+   - Set up a task board using GitHub Issues and Projects. Commands are in `docs/workflow.md` under Task board.
    - Open the team's first pull request, following the branch naming and commit conventions in `docs/workflow.md`.
    - If the team wants the optional toolbox, copy `toolbox/` and the root `pyproject.toml` (the lint config) into their repo too, and tell them plainly that everything in it is optional and the sample strategy must be replaced, not submitted unchanged.
 

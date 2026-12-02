@@ -20,7 +20,7 @@ Tell the team, in plain language:
 
 ## Step 3: onboarding questions, one at a time
 
-Ask these questions one at a time. Wait for an answer before moving to the next one. Save each answer to the team file (`TEAM.md` in the starter folder) as you go.
+Ask these questions one at a time. Wait for an answer before moving to the next one. Save each answer to the team file (`TEAM.md` at the root of the team's repository; if it is not there yet, copy it from `starter/TEAM.md` in this pack first) as you go.
 
 1. Do you already have your team's repository link? If yes, check that it opens, that it is public, and that every member has access. If no, help them create it with `gh repo create`.
 2. What is your team called, and what is your project called? (See `docs/naming.md`. The project name can change later as long as it fits what you build; `docs/naming.md` has a rename checklist.)
@@ -41,7 +41,7 @@ Tick the matching box in `TEAM.md`'s "Onboarding status" list as soon as each st
 4. Copy `.github/` (pull request template, issue templates, CI workflow) into the team's repo.
 5. If the team's repo is empty, make the first commit on `main` yourself: a README with the project name and the "educational project, not financial advice" disclaimer visible in it. Only then set up branch protection on `main` through `gh`, following `docs/workflow.md`. With the lock on, the person who opened a pull request cannot approve their own, a second member has to.
 6. Everything after that first commit goes in through a pull request from a branch, never a direct push.
-7. Set up a task board using GitHub Issues and Projects.
+7. Set up a task board using GitHub Issues and Projects. Commands are in `docs/workflow.md` under Task board.
 8. Open the team's first pull request, following the branch naming and commit conventions in `docs/workflow.md`.
 9. If the team wants it, copy `toolbox/` and the root `pyproject.toml` (the lint config) into their repo. Tell them plainly: everything in the toolbox is optional, and the sample strategy must be replaced before submission, not submitted unchanged.
 

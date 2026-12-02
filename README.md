@@ -8,7 +8,7 @@ It gives your team:
 - Docs for naming your project, your strategy, your backtest, your data, your roles, and your workflow.
 - Both grading rubrics, so you know exactly what is scored.
 - Ready-to-copy GitHub files: pull request template, issue templates, and a CI workflow.
-- A starter folder with the few files every team repo needs.
+- Starter files: the few files every team repo needs, copied to the root of the team repo.
 - An optional toolbox: a data loader, a backtest script, a sample strategy, and a Streamlit app template. All optional. Use them, replace them, or ignore them.
 
 This is not a finished app. It is scaffolding and rules. The build is yours.
@@ -42,7 +42,7 @@ Read the whole fin1209-vibe-coder-starter-pack repo: AGENTS.md first, then every
 Summarize the pack to me and my team in plain language: the challenge, the fair-play rules, the two rubrics, and the checkpoints.
 Then run the onboarding process one question at a time, waiting for my answer before asking the next question.
 Save our answers to the team file as you go.
-Once onboarding is done, set up our team's own repository one step at a time: the starter folder, branch protection on main, our task board, and our first pull request.
+Once onboarding is done, set up our team's own repository one step at a time: the starter files, branch protection on main, our task board, and our first pull request.
 Our team repository is: <paste your repo link here>
 ```
 
