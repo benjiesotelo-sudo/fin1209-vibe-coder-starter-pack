@@ -71,3 +71,10 @@ gh api repos/<owner>/<repo>/branches/main/protection
 ## Task board
 
 Use GitHub Issues for individual tasks, and a GitHub Project (board view) to track them across columns such as To do, In progress, In review, Done. Link issues to the pull requests that close them (`Closes #<issue-number>` in the PR description).
+
+- Before the first project command, check the sign-in: `gh auth status`. If the token scopes do not list `project`, a team member runs `gh auth refresh -s project` themselves (it opens a browser sign-in; the agent does not do this for them).
+- Create the board: `gh project create --owner <owner> --title "<project name> tasks"` (use `@me` as the owner for a personal account). Note the project number it prints.
+- Link it to the team repository: `gh project link <number> --owner <owner> --repo <owner>/<repo>`.
+- One issue per task, assigned to the member who owns it: `gh issue create --repo <owner>/<repo> --title "<task>" --body "<what done looks like>" --assignee <username>`.
+- Put each issue on the board: `gh project item-add <number> --owner <owner> --url <issue link>`.
+- If the team cannot add the `project` permission, GitHub Issues alone are an acceptable task board: one issue per task, assigned, closed by the pull request that finishes it. Say so in `TEAM.md`.
