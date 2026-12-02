@@ -24,7 +24,7 @@ Before you submit, test your program on the past month of data:
 - "Past month" means the last 21 US trading days before your team's final run. Print the exact dates in your results.
 - Sample size matters. One stock for one month is around 21 calls, which is too few to mean much on its own. Aim for at least 30 calls across your test. If your team ends up with fewer, say so and explain why.
 
-See `backtesting.md` for the mechanics. Report your results in `starter/RESULTS.md`, using the same scorecard fields every team uses.
+See `backtesting.md` for the mechanics. Report your results in `RESULTS.md` at the root of your repository, using the same scorecard fields every team uses.
 
 ## Write your rules down first
 

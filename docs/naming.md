@@ -12,7 +12,7 @@ Your project name can change any time, as long as it still fits what you actuall
 
 - [ ] Repository name on GitHub (`gh repo rename <new-name>`), if you want the repo itself renamed.
 - [ ] Title and references in your README.
-- [ ] `TEAM.md` in your starter folder.
+- [ ] `TEAM.md` at the root of your repository.
 - [ ] Any title text in your Streamlit app (`toolbox/app.py` or your own app file), if you used it.
 - [ ] Your video title card and any spoken references in your script.
 - [ ] Open pull request titles and issue titles that mention the old name, if any are still open.

@@ -2,7 +2,7 @@
 
 Your predictions must follow explicit, documented rules. You are not limited to strategies from the course material. You may use any strategy, technical, fundamental, statistical, or a mix, as long as every rule is written down with its source.
 
-Fill in `starter/STRATEGY.md` with one entry per rule, using this shape:
+Fill in `STRATEGY.md` (copied to the root of your team's repository during setup) with one entry per rule, using this shape:
 
 ## Per-rule template
 

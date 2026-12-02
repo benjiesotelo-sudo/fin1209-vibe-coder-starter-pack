@@ -37,6 +37,6 @@ ruff check toolbox                           # lint
 Keep the same shape so the rest of the toolbox still works:
 - `data_loader.load(ticker)` should keep returning a pandas DataFrame with adjusted OHLCV columns.
 - A prediction function passed to `backtest.run()` should keep the same signature: it takes the data available up to a date, and returns a call.
-- The scorecard fields `backtest.py` prints should stay the same, so your results are comparable to other teams' and to `starter/RESULTS.md`.
+- The scorecard fields `backtest.py` prints should stay the same, so your results are comparable to other teams' and to `RESULTS.md` at the root of your repository.
 
 You do not have to use any of this. If you write your own data loading, backtest, or app, just make sure it follows the rules in `docs/data.md`, `docs/backtesting.md`, and `docs/fair-play-rules.md`.

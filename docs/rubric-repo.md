@@ -38,9 +38,11 @@ Grading favors honest, careful measurement over a high profit number. One month 
 
 ## Results (prediction quality), 15 points
 
-- Excellent (12-15): results are reported honestly with full context (sample size, dates, baseline), whatever the actual number turned out to be.
-- Good (8-11): results reported but missing some context (for example no baseline comparison shown alongside the number).
-- Weak (4-7): results reported selectively or without enough context to judge them.
+This is about how the calls actually did, not whether the test was built honestly, that is scored separately above. A loss, reported with full context, still earns the Good or Weak band here, not zero: the grading rewards careful, honest measurement, not a flashy number.
+
+- Excellent (12-15): the strategy's calls clearly beat the buy-and-hold baseline over the tested days, with full context (sample size, dates, the baseline figure shown alongside it).
+- Good (8-11): the strategy's calls are roughly in line with, or modestly ahead of or behind, the baseline, reported with full context.
+- Weak (4-7): the strategy's calls clearly lag the baseline, or the comparison is missing some context (for example sample size or the baseline figure not shown alongside the result), but what is reported is honest.
 - Missing (0-3): no results reported, or results presented without the backtest behind them.
 
 ## Working program and code quality, 10 points

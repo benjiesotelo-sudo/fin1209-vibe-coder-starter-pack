@@ -24,13 +24,15 @@ This repository is a starter pack for a FIN1209 final project team. It is not th
    Save every answer to the team file as you go, so the process can resume if it is interrupted.
 
 4. Once onboarding is done, set up the team's own repository one step at a time. Do this inside the team's repository, never inside this pack, and never by pushing to or opening a pull request against any other team's repository:
-   - Copy `starter/` into the team's repo and fill in the team file, strategy card, roles file, and results scorecard with what you learned in onboarding.
+   - Copy the contents of `starter/` (`TEAM.md`, `STRATEGY.md`, `ROLES.md`, `RESULTS.md`) to the ROOT of the team's repository, not into a `starter/` subfolder. These four files live at the repository root from now on, that is the one place they live, every reference to them in this pack means that location.
+   - Copy `docs/` into the team's repo too, so the skills, the templates, and the README all still resolve once the team is working in their own repository.
    - Copy the three skills from `.agents/skills/` into the team's repo so they keep working there.
    - Copy `.github/` (pull request template, issue templates, CI workflow) into the team's repo.
-   - Set up branch protection on `main` through `gh`, as described in `docs/workflow.md`.
+   - If the team's repo is empty, make the first commit on `main` yourself: a README with the project name and the "educational project, not financial advice" disclaimer visible in it. Only after that commit exists, set up branch protection on `main` through `gh`, as described in `docs/workflow.md`. With the lock on, remember the person who opens a pull request cannot approve their own, a second member has to.
+   - Everything after that first commit goes in through a pull request from a branch, never a direct push, including the files above.
    - Set up a task board using GitHub Issues and Projects.
    - Open the team's first pull request, following the branch naming and commit conventions in `docs/workflow.md`.
-   - If the team wants the optional toolbox, copy `toolbox/` into their repo too, and tell them plainly that everything in it is optional and the sample strategy must be replaced, not submitted unchanged.
+   - If the team wants the optional toolbox, copy `toolbox/` and the root `pyproject.toml` (the lint config) into their repo too, and tell them plainly that everything in it is optional and the sample strategy must be replaced, not submitted unchanged.
 
 5. Before submission, run the submission check against both rubrics (`.agents/skills/submission-check/SKILL.md`, or `docs/submission-checklist.md` if that skill is not available). List anything missing in plain language.
 

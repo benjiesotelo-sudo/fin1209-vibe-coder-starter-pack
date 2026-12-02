@@ -24,4 +24,4 @@ That is the whole challenge in one line. Everything else in this pack is scaffol
 
 ## Think hackathon, not homework
 
-This is a hackathon on a fixed track. The track keeps you from running out of time. What you build inside it is yours to be bold with. Reward is in the grading for careful, honest measurement, not for a flashy number.
+This is a hackathon on a fixed track. The track keeps you from running out of time. What you build inside it is yours to be bold with. The grading rewards careful, honest measurement, not a flashy number.

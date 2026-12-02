@@ -33,13 +33,15 @@ Ask these questions one at a time. Wait for an answer before moving to the next 
 
 Do this inside the team's own repository. Never push to, or open a pull request in, any repository other than the team's own.
 
-1. Copy `starter/` into the team's repo. Fill in `TEAM.md`, `STRATEGY.md`, `ROLES.md`, and `RESULTS.md` with what you learned in onboarding.
-2. Copy `.agents/skills/` into the team's repo so the three skills keep working there.
-3. Copy `.github/` (pull request template, issue templates, CI workflow) into the team's repo.
-4. Set up branch protection on `main` through `gh`, following `docs/workflow.md`.
-5. Set up a task board using GitHub Issues and Projects.
-6. Open the team's first pull request, following the branch naming and commit conventions in `docs/workflow.md`.
-7. If the team wants it, copy `toolbox/` into their repo. Tell them plainly: everything in it is optional, and the sample strategy must be replaced before submission, not submitted unchanged.
+1. Copy the contents of `starter/` (`TEAM.md`, `STRATEGY.md`, `ROLES.md`, `RESULTS.md`) to the ROOT of the team's repository, not into a `starter/` subfolder. These four files live at the repository root from now on, everywhere else in this pack that is the one place they mean.
+2. Copy `docs/` into the team's repo too, so the skills, templates, and README all still resolve from inside the team's own repository.
+3. Copy `.agents/skills/` into the team's repo so the three skills keep working there.
+4. Copy `.github/` (pull request template, issue templates, CI workflow) into the team's repo.
+5. If the team's repo is empty, make the first commit on `main` yourself: a README with the project name and the "educational project, not financial advice" disclaimer visible in it. Only then set up branch protection on `main` through `gh`, following `docs/workflow.md`. With the lock on, the person who opened a pull request cannot approve their own, a second member has to.
+6. Everything after that first commit goes in through a pull request from a branch, never a direct push.
+7. Set up a task board using GitHub Issues and Projects.
+8. Open the team's first pull request, following the branch naming and commit conventions in `docs/workflow.md`.
+9. If the team wants it, copy `toolbox/` and the root `pyproject.toml` (the lint config) into their repo. Tell them plainly: everything in the toolbox is optional, and the sample strategy must be replaced before submission, not submitted unchanged.
 
 ## Step 5: ongoing status checks
 

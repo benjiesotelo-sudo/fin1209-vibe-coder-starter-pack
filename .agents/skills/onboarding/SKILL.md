@@ -8,7 +8,7 @@ metadata:
 
 # Onboarding
 
-Use this skill when a student team is starting with the FIN1209 vibe coder starter pack and has not finished onboarding (check `TEAM.md` or `starter/TEAM.md`: if the "Onboarding status" checklist there is incomplete, onboarding is not done).
+Use this skill when a student team is starting with the FIN1209 vibe coder starter pack and has not finished onboarding. `TEAM.md` lives at the root of the team's repository once adopted, or in `starter/TEAM.md` inside this pack before adoption. Check its "Onboarding status" checklist: if it is incomplete, onboarding is not done.
 
 ## Before asking anything
 
@@ -41,13 +41,15 @@ After every answer, write it into the team's `TEAM.md` immediately, and check of
 
 Once all six questions are answered, do these in order, one at a time, confirming each is done before moving to the next:
 
-1. Copy `starter/` into the team's repo. Fill in `TEAM.md`, `STRATEGY.md`, `ROLES.md`, `RESULTS.md` with what you just learned.
-2. Copy `.agents/skills/` (this skill, `where-are-we`, `submission-check`) into the team's repo.
-3. Copy `.github/` (pull request template, issue templates, CI workflow) into the team's repo.
-4. Set up branch protection on `main` through `gh`, following `docs/workflow.md`.
-5. Set up a task board using GitHub Issues and Projects.
-6. Open the team's first pull request, following `docs/workflow.md`.
-7. If the team wants it, copy `toolbox/` into their repo too, and say plainly: everything in it is optional, and the sample strategy must be replaced before submission.
+1. Copy the contents of `starter/` (`TEAM.md`, `STRATEGY.md`, `ROLES.md`, `RESULTS.md`) to the ROOT of the team's repository, not into a `starter/` subfolder. These four files live at the repository root from now on; that is the one place they live.
+2. Copy `docs/` into the team's repo too, so the other skills and the templates still resolve once you are working inside the team's own repository.
+3. Copy `.agents/skills/` (this skill, `where-are-we`, `submission-check`) into the team's repo.
+4. Copy `.github/` (pull request template, issue templates, CI workflow) into the team's repo.
+5. If the team's repo is empty, make the first commit on `main` yourself: a README with the project name and the "educational project, not financial advice" disclaimer visible in it. Only then set up branch protection on `main` through `gh`, following `docs/workflow.md`. With the lock on, the person who opened a pull request cannot approve their own, a second member has to.
+6. Everything after that first commit goes in through a pull request from a branch, never a direct push.
+7. Set up a task board using GitHub Issues and Projects.
+8. Open the team's first pull request, following `docs/workflow.md`.
+9. If the team wants it, copy `toolbox/` and the root `pyproject.toml` (the lint config) into their repo too, and say plainly: everything in the toolbox is optional, and the sample strategy must be replaced before submission.
 
 Check off each step in the team file's "Onboarding status" list as it completes.
 

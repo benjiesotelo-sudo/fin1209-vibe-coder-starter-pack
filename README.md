@@ -4,7 +4,7 @@ A starter pack for FIN1209 final project teams who are building their project wi
 
 It gives your team:
 - A fixed challenge and fair-play rules, so every team is tested the same honest way.
-- Free entry points for an AI agent to read first: `AGENTS.md` and `START_HERE.md`.
+- Entry points for an AI agent to read first: `AGENTS.md` and `START_HERE.md`.
 - Docs for naming your project, your strategy, your backtest, your data, your roles, and your workflow.
 - Both grading rubrics, so you know exactly what is scored.
 - Ready-to-copy GitHub files: pull request template, issue templates, and a CI workflow.
@@ -25,7 +25,7 @@ Read the full challenge in `docs/challenge.md` and the fair-play rules in `docs/
 
 ## How your team starts
 
-1. Clone this pack somewhere on your machine (not inside your team repo).
+1. Clone this pack somewhere on your machine, outside your team repo: `git clone https://github.com/benjiesotelo-sudo/fin1209-vibe-coder-starter-pack`
 2. Point your AI coding agent at this pack and give it the copy-paste prompt below.
 3. Let the agent read `AGENTS.md`, summarize the pack to your team, and ask the onboarding questions one at a time.
 4. The agent saves your answers to one team file, then sets up your team's repo one step at a time: folders, branch protection, your task board, and your first pull request.
@@ -37,7 +37,8 @@ Give your agent this prompt after cloning the pack:
 
 ```
 I am starting my FIN1209 final project with my team.
-Read the whole fin1209-vibe-coder-starter-pack repo you were just pointed at: AGENTS.md first, then every file in docs/.
+Clone https://github.com/benjiesotelo-sudo/fin1209-vibe-coder-starter-pack to a folder outside my team repo, if it is not already cloned.
+Read the whole fin1209-vibe-coder-starter-pack repo: AGENTS.md first, then every file in docs/.
 Summarize the pack to me and my team in plain language: the challenge, the fair-play rules, the two rubrics, and the checkpoints.
 Then run the onboarding process one question at a time, waiting for my answer before asking the next question.
 Save our answers to the team file as you go.
@@ -69,7 +70,7 @@ Our team repository is: <paste your repo link here>
 | Repository rubric | `docs/rubric-repo.md` |
 | Video rubric | `docs/rubric-video.md` |
 | Submission checklist | `docs/submission-checklist.md` |
-| Starter folder for your team repo | `starter/` |
+| Starter files (go to your repo's root, not a subfolder) | `starter/` |
 | Optional toolbox | `toolbox/` (see `toolbox/README.md`) |
 | Onboarding, status, and submission-check skills | `.agents/skills/` |
 

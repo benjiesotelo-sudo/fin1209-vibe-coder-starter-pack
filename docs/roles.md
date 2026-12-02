@@ -13,7 +13,7 @@ Every member needs a role. Roles can be shared or doubled up to fit your team si
 
 ## Filling in your roles file
 
-In `starter/ROLES.md`, list every team member and their role (or roles). If two people share a role, say so. If someone has a secondary role, list that too.
+In `ROLES.md` (copied to the root of your team's repository during setup), list every team member and their role (or roles). If two people share a role, say so. If someone has a secondary role, list that too.
 
 ## Why this matters for grading
 

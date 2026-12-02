@@ -17,11 +17,11 @@ A backtest is how you measure accuracy or win rate before you trust your program
 
 ## Where this is scored
 
-Backtest rigor is worth 20 of the 100 repository rubric points (see `rubric-repo.md`). Reward is for honest, careful measurement, not for a high profit number. One month of profit is mostly luck. A careful test with a modest result scores better than a flashy result with a leaky test.
+Backtest rigor is worth 20 of the 100 repository rubric points (see `rubric-repo.md`). The grading rewards careful, honest measurement, not a flashy number. One month of profit is mostly luck. A careful test with a modest result scores better than a flashy result with a leaky test.
 
 ## Reporting
 
-Fill in `starter/RESULTS.md` with your scorecard. `toolbox/backtest.py`, if you use it, prints this scorecard directly from a run.
+Fill in `RESULTS.md` (copied to the root of your team's repository during setup) with your scorecard. `toolbox/backtest.py`, if you use it, prints this scorecard directly from a run.
 
 ## Using the toolbox backtest script
 
