@@ -23,7 +23,7 @@ Keep it short and lowercase, with hyphens between words.
 
 Example: `feat: add walk-forward split to backtest script`
 
-Keep the summary under about 72 characters. Add detail in the commit body if needed. Never use an em dash or an en dash in a commit message, use a plain hyphen or just a comma.
+Keep the summary under about 72 characters. Add detail in the commit body if needed.
 
 ## Pull requests
 
@@ -39,7 +39,6 @@ Before approving a pull request, check:
 - [ ] No look-ahead leakage introduced in any data or backtest code.
 - [ ] Tests still pass (`pytest` if the toolbox tests are in use).
 - [ ] No secrets, API keys, or `.env` values committed.
-- [ ] No em dash or en dash introduced in docs or commit messages.
 - [ ] Documentation updated if behavior changed.
 
 ## Branch protection through `gh`

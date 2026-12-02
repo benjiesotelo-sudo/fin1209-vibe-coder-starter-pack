@@ -41,7 +41,9 @@ After every answer, write it into the team's `TEAM.md` immediately, and check of
 
 Once all six questions are answered, do these in order, one at a time, confirming each is done before moving to the next:
 
-1. Copy the contents of `starter/` (`TEAM.md`, `STRATEGY.md`, `ROLES.md`, `RESULTS.md`) to the ROOT of the team's repository, not into a `starter/` subfolder. These four files live at the repository root from now on; that is the one place they live.
+Tick the matching box in `TEAM.md`'s "Onboarding status" list as soon as each step below is done, before you start the next one, not only at the very end.
+
+1. Copy the contents of `starter/` (`TEAM.md`, `STRATEGY.md`, `ROLES.md`, `RESULTS.md`) to the ROOT of the team's repository, not into a `starter/` subfolder. These four files live at the repository root from now on; that is the one place they live. Then fill them in from what you just learned: put the team and member/role answers into `TEAM.md` and `ROLES.md`, and start `STRATEGY.md` with the chosen idea. `RESULTS.md` is filled in later, after the honest test runs.
 2. Copy `docs/` into the team's repo too, so the other skills and the templates still resolve once you are working inside the team's own repository.
 3. Copy `.agents/skills/` (this skill, `where-are-we`, `submission-check`) into the team's repo.
 4. Copy `.github/` (pull request template, issue templates, CI workflow) into the team's repo.

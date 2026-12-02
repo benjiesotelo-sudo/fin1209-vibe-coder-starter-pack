@@ -33,7 +33,9 @@ Ask these questions one at a time. Wait for an answer before moving to the next 
 
 Do this inside the team's own repository. Never push to, or open a pull request in, any repository other than the team's own.
 
-1. Copy the contents of `starter/` (`TEAM.md`, `STRATEGY.md`, `ROLES.md`, `RESULTS.md`) to the ROOT of the team's repository, not into a `starter/` subfolder. These four files live at the repository root from now on, everywhere else in this pack that is the one place they mean.
+Tick the matching box in `TEAM.md`'s "Onboarding status" list as soon as each step below is done, before you start the next one, not only at the very end.
+
+1. Copy the contents of `starter/` (`TEAM.md`, `STRATEGY.md`, `ROLES.md`, `RESULTS.md`) to the ROOT of the team's repository, not into a `starter/` subfolder. These four files live at the repository root from now on, everywhere else in this pack that is the one place they mean. Then fill them in from what you learned in onboarding: put the team and member/role answers into `TEAM.md` and `ROLES.md`, and start `STRATEGY.md` with the chosen idea. `RESULTS.md` is filled in later, after the honest test runs.
 2. Copy `docs/` into the team's repo too, so the skills, templates, and README all still resolve from inside the team's own repository.
 3. Copy `.agents/skills/` into the team's repo so the three skills keep working there.
 4. Copy `.github/` (pull request template, issue templates, CI workflow) into the team's repo.

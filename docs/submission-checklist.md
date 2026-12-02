@@ -16,7 +16,6 @@ Run through this before you submit. Your agent's submission-check skill (`.agent
 - [ ] Commit messages follow the convention in `docs/workflow.md`.
 - [ ] `ROLES.md` matches who actually did what in the commit and pull request history.
 - [ ] "Educational project, not financial advice" is visible in the README and in the app, if there is one.
-- [ ] No em dash or en dash anywhere in the repo's docs or commit messages.
 - [ ] No secrets or `.env` values committed.
 
 ## Video

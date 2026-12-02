@@ -24,7 +24,8 @@ This repository is a starter pack for a FIN1209 final project team. It is not th
    Save every answer to the team file as you go, so the process can resume if it is interrupted.
 
 4. Once onboarding is done, set up the team's own repository one step at a time. Do this inside the team's repository, never inside this pack, and never by pushing to or opening a pull request against any other team's repository:
-   - Copy the contents of `starter/` (`TEAM.md`, `STRATEGY.md`, `ROLES.md`, `RESULTS.md`) to the ROOT of the team's repository, not into a `starter/` subfolder. These four files live at the repository root from now on, that is the one place they live, every reference to them in this pack means that location.
+   Tick the matching box in `TEAM.md`'s "Onboarding status" list as soon as each step below is done, before you start the next one, not only at the very end.
+   - Copy the contents of `starter/` (`TEAM.md`, `STRATEGY.md`, `ROLES.md`, `RESULTS.md`) to the ROOT of the team's repository, not into a `starter/` subfolder. These four files live at the repository root from now on, that is the one place they live, every reference to them in this pack means that location. Then fill them in from what you learned in onboarding: put the team and member/role answers into `TEAM.md` and `ROLES.md`, and start `STRATEGY.md` with the chosen idea. `RESULTS.md` is filled in later, after the honest test runs.
    - Copy `docs/` into the team's repo too, so the skills, the templates, and the README all still resolve once the team is working in their own repository.
    - Copy the three skills from `.agents/skills/` into the team's repo so they keep working there.
    - Copy `.github/` (pull request template, issue templates, CI workflow) into the team's repo.
