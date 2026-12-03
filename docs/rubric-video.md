@@ -1,7 +1,5 @@
 # Video rubric (out of 100)
 
-Weights are suggested starting points and may be adjusted before grading.
-
 | Criterion | Points | Excellent | Good | Weak | Missing |
 |---|---|---|---|---|---|
 | Clarity of explanation | 30 | **(25-30)** A non-expert viewer can follow what the program does and why, start to finish, no unexplained jargon. | **(18-24)** Mostly clear, one or two confusing stretches. | **(10-17)** Hard to follow in places, assumes knowledge the viewer does not have. | **(0-9)** Unclear throughout. |

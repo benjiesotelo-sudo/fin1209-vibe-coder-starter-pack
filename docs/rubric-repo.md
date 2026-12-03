@@ -1,6 +1,6 @@
 # Repository rubric (out of 100)
 
-This project is the second exam for the course and counts 25% of the course grade. The repository and the video are each half of the project grade. These weights are suggested starting points and may be adjusted before grading.
+This project is the second exam for the course and counts 25% of the course grade. The repository and the video are each half of the project grade.
 
 Grading favors honest, careful measurement over a high profit number. One month of profit is mostly luck.
 
