@@ -2,6 +2,8 @@
 
 This file repeats the agent-first process in `AGENTS.md` as plain steps, for an agent that does not load repository skills automatically. If your agent already read `AGENTS.md` and `.agents/skills/`, you do not need this file separately, it covers the same ground.
 
+If git, GitHub CLI, Python, or superpowers are not on this machine yet, see `SETUP.md` first, then come back here.
+
 ## Step 1: read the pack
 
 Read, in this order:
