@@ -17,6 +17,29 @@ This is not a finished app. It is scaffolding and rules. The build is yours.
 
 This is an educational project. Nothing produced by this pack, or by any project built from it, is financial advice.
 
+## Start here
+
+Before anything else, get these five things on your machine. One line each on what it is for:
+
+- **git** - tracks every change your team makes, so nothing is lost and everyone can review before it ships.
+- **GitHub CLI (`gh`)** - lets your coding agent open pull requests and set up branch protection from the terminal, instead of you clicking through the GitHub website.
+- **A Codex account** - signs you in to Codex CLI, the agent that will do this setup and the rest of the build. Codex accepts two sign-in methods: signing in with your ChatGPT account, or signing in with an API key. Source: OpenAI's own Codex authentication page, https://learn.chatgpt.com/docs/auth.
+- **Python** - runs the toolbox and any strategy code your team writes; the toolbox needs Python 3.9 or newer.
+- **Superpowers** - a skills package for your coding agent, at https://github.com/obra/superpowers, that makes it ask what you are building, plan before it codes, and work in small reviewable steps.
+
+Then install Codex and let it do the rest:
+
+1. Open a terminal. On macOS, that is the Terminal app (search for "Terminal" in Spotlight). On Windows, that is PowerShell (search for "PowerShell" in the Start menu). Make or pick a folder for your project, and in the terminal move into it, for example `cd Desktop/my-project`.
+2. Install Codex CLI, from OpenAI's own install page, https://developers.openai.com/codex/cli:
+   - macOS or Linux: `curl -fsSL https://chatgpt.com/codex/install.sh | sh`
+   - Windows, in a new PowerShell window: `powershell -ExecutionPolicy ByPass -c "irm https://chatgpt.com/codex/install.ps1 | iex"`
+3. From inside that same project folder, start Codex in yolo mode right away: `codex --yolo` (the flag's full name is `--dangerously-bypass-approvals-and-sandbox`). The first time you run it, Codex opens a browser window and asks you to sign in, with either your ChatGPT account or an API key; sign in there, and Codex continues straight into yolo mode once you are done. Yolo mode lets Codex run commands and edit files without stopping to ask you first, which is exactly why you only run it inside a project folder you are fine letting it change, never from your home folder or anywhere with files you have not backed up.
+4. Paste this one line into Codex:
+   ```
+   Read https://github.com/benjiesotelo-sudo/fin1209-vibe-coder-starter-pack/blob/main/SETUP.md and follow it to set up my machine for the FIN1209 starter pack.
+   ```
+5. Codex checks what is already installed, installs what is missing, asks you to sign in wherever a sign in is needed, and then continues on to the onboarding steps below on its own.
+
 ## The challenge, in one line
 
 Build a program that can be profitable on US stocks, using free data, and prove it with an honest test.
@@ -57,6 +80,7 @@ Our team repository is: <paste your repo link here>
 | What | Where |
 |---|---|
 | Agent entry points | `AGENTS.md`, `START_HERE.md` |
+| Machine setup for a new student (git, GitHub CLI, Python, superpowers, status line) | `SETUP.md` |
 | The challenge and rules | `docs/challenge.md`, `docs/fair-play-rules.md` |
 | Checkpoints with dates | `docs/checkpoints.md` |
 | Project naming | `docs/naming.md` |
