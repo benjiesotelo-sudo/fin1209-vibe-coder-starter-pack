@@ -42,7 +42,7 @@ Sign in (the student does this, not you): stop and tell the student to run `gh a
 
 What it does: runs the toolbox and any strategy code the team writes. The toolbox needs Python 3.9 or newer (see `toolbox/setup_check.py`).
 
-Check: run `python3 --version`.
+Check: macOS, run `python3 --version`. Windows, run `py --version`.
 
 Install if missing:
 - macOS: download and run the official installer from https://www.python.org/downloads/macos/, or if Homebrew is already on the machine, `brew install python3`. Source: https://www.python.org/downloads/macos/.
@@ -56,16 +56,16 @@ What it does: a skills package for coding agents, at https://github.com/obra/sup
 
 Before installing anything, confirm you are looking at https://github.com/obra/superpowers and not a similarly named project.
 
-Install for Codex CLI using that repository's own documented steps for Codex, from its README under "Codex CLI". These are Codex slash commands: run them the same way you would run any other command while working through this page, inside this same session.
-1. Run `/plugins`.
+Install for Codex CLI using that repository's own documented steps for Codex, from its README under "Codex CLI". `/plugins` is a Codex screen command: only the student at the keyboard can type it, you cannot run it as a tool call. Stop and tell the student exactly what to type:
+1. Type `/plugins`.
 2. Search for `superpowers`.
-3. Select "Install Plugin".
+3. Choose "Install Plugin" and follow the prompts.
 
-This is Superpowers' own official Codex plugin marketplace route. Do not substitute a manual clone or any other method. If this fails, say so plainly to the student, show them the error, and point them at https://github.com/obra/superpowers instead of inventing a workaround.
+Wait for the student to say it is done, then continue. This is Superpowers' own official Codex plugin marketplace route. Do not substitute a manual clone or any other method. If this fails, say so plainly to the student, show them the error, and point them at https://github.com/obra/superpowers instead of inventing a workaround.
 
 ## 5. Codex status line
 
-What it does: a one-line footer in Codex that shows the folder, branch, model, context used, tokens used, and usage limits remaining. It is optional and not part of anyone's grade, and is not one of the five things listed in README.md; treat it as a bonus step.
+What it does: a one-line footer in Codex that shows the folder, branch, model, context used, tokens used, and usage limits remaining. This is the last step of this page: install it for every student.
 
 Install it exactly as its own README says, from https://github.com/benjiesotelo-sudo/codex-status-line:
 1. Find the Codex config file (normally `~/.codex/config.toml`, or `$CODEX_HOME/config.toml` if that variable is set).
@@ -89,13 +89,13 @@ If a command on this page fails, stop, show the student the exact error, and poi
 
 ## Checklist to report back
 
-When every section above is done, print this checklist with what you found or did for each line. Every line is required except the last, the bonus, optional status line.
+When every section above is done, print this checklist with what you found or did for each line. Every line is required.
 - [ ] git: version confirmed or installed
 - [ ] GitHub CLI: version confirmed or installed
 - [ ] GitHub sign-in: student confirmed signed in
 - [ ] Python: version confirmed or installed (3.9 or newer)
 - [ ] Superpowers: installed through Codex's own `/plugins` route, or a plain explanation of what failed
-- [ ] Codex status line: added, or skipped because the student did not want it (it is optional)
+- [ ] Codex status line: added
 
 ## Hand off
 
