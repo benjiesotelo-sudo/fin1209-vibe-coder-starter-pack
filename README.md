@@ -19,13 +19,14 @@ This is an educational project. Nothing produced by this pack, or by any project
 
 ## Start here
 
-Before anything else, get these five things on your machine. One line each on what it is for:
+Before anything else, get these six things on your machine. One line each on what it is for:
 
 - **git** - tracks every change your team makes, so nothing is lost and everyone can review before it ships.
 - **GitHub CLI (`gh`)** - lets your coding agent open pull requests and set up branch protection from the terminal, instead of you clicking through the GitHub website.
 - **A Codex account** - signs you in to Codex CLI, the agent that will do this setup and the rest of the build. Codex accepts two sign-in methods: signing in with your ChatGPT account, or signing in with an API key. Source: OpenAI's own Codex authentication page, https://learn.chatgpt.com/docs/auth.
 - **Python** - runs the toolbox and any strategy code your team writes; the toolbox needs Python 3.9 or newer.
 - **Superpowers** - a skills package for your coding agent, at https://github.com/obra/superpowers, that makes it ask what you are building, plan before it codes, and work in small reviewable steps.
+- **Codex status line** - a one-line footer in Codex, from https://github.com/benjiesotelo-sudo/codex-status-line, that shows your folder, branch, model, and usage limits; Codex adds it as the last setup step.
 
 Then install Codex and let it do the rest:
 
@@ -38,7 +39,7 @@ Then install Codex and let it do the rest:
    ```
    Read https://github.com/benjiesotelo-sudo/fin1209-vibe-coder-starter-pack/blob/main/SETUP.md and follow it to set up my machine for the FIN1209 starter pack.
    ```
-5. Codex checks what is already installed, installs what is missing, asks you to sign in wherever a sign in is needed, and then continues on to the onboarding steps below on its own.
+5. Codex checks what is already installed, installs what is missing, asks you to sign in wherever a sign in is needed, and then continues on to the onboarding steps below on its own. For one step, installing Superpowers, Codex will stop and ask you to type a command yourself, since that step only works when you type it; it will tell you exactly what to type and wait for you to confirm before moving on.
 
 ## The challenge, in one line
 
