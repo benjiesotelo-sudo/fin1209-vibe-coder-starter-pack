@@ -1,3 +1,5 @@
+![FIN1209 Vibe Coder Starter Pack banner](docs/banner.jpg)
+
 # FIN1209 vibe coder starter pack
 
 A starter pack for FIN1209 final project teams who are building their project with an AI coding agent (for example Codex CLI).
