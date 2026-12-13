@@ -12,7 +12,7 @@ That is the whole challenge in one line. Everything else in this pack is scaffol
 - You test it honestly on the past month before you submit. See `fair-play-rules.md` and `backtesting.md`.
 - You write down your rules before you call the result a "win". See `strategy.md`.
 - Every member has a role. All work goes through pull requests. See `roles.md` and `workflow.md`.
-- Repo and video due 12 December 2026.
+- Repo and video due 15 January 2027, 1:00 PM (Manila time).
 
 ## What is free for your team to choose
 

@@ -18,7 +18,7 @@ Tell the team, in plain language:
 - The challenge: build a program that can be profitable on US stocks, tested honestly.
 - The fair-play rules: free data, forecasting not describing, an honest backtest, documented strategy rules, roles for every member, pull requests only.
 - The two rubrics and their weights.
-- The checkpoints and dates, from 3 December to 12 December 2026.
+- The checkpoints and dates, from 3 December 2026 to 15 January 2027.
 
 ## Step 3: onboarding questions, one at a time
 

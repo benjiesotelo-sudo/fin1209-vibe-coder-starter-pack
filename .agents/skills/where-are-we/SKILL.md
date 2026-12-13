@@ -14,7 +14,7 @@ Use this skill any time a team member asks for a status check: "where are we", "
 
 1. Read the team's `TEAM.md`. Once the team has adopted the pack, it lives at the root of their repository (not inside a `starter/` subfolder). Before adoption, it is `starter/TEAM.md` inside this pack.
 2. Read the "Onboarding status" checklist and the "Current checkpoint" section.
-3. Compare against `docs/checkpoints.md` (the checkpoint schedule, 3 December to 12 December 2026) to find which checkpoint the team should be at or near, by date.
+3. Compare against `docs/checkpoints.md` (the checkpoint schedule, 3 December 2026 to 15 January 2027) to find which checkpoint the team should be at or near, by date.
 4. Report, in plain language:
    - The last completed checkpoint.
    - Whether the team is on schedule, ahead, or behind, based on today's date versus the checkpoint dates.

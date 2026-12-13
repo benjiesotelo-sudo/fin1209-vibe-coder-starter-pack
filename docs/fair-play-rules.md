@@ -45,4 +45,4 @@ Keep "educational project, not financial advice" visible in your team's README a
 
 ## Dates
 
-Repo and video due 12 December 2026. See `checkpoints.md`.
+Repo and video due 15 January 2027, 1:00 PM (Manila time). See `checkpoints.md`.

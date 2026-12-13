@@ -113,4 +113,4 @@ What stood out in it: clear explanation. Your video must end differently from th
 
 ## Dates
 
-Due 12 December 2026: your team repository and your 5-minute video. See `docs/checkpoints.md` for the full schedule from 3 December to 12 December.
+Due 15 January 2027, 1:00 PM (Manila time): your team repository and your 5-minute video. See `docs/checkpoints.md` for the full schedule from 3 December 2026 to 15 January 2027.
